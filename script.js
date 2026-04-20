@@ -16,7 +16,6 @@ async function info(p) {
         const url=`https://api.weatherapi.com/v1/current.json?key=0c80b2b56f1943ada19100744230103&q=${p}&aqi=no`;
         const weatherApi = await fetch(url);
         const result = await weatherApi.json();
-        console.log(url);
         console.log(result);
         displayCard.style.visibility="visible";
         e.style.visibility="hidden";
@@ -30,7 +29,6 @@ async function info(p) {
         humidity.innerHTML=result.current.humidity+"%";
         // dispalying wind speed
         wind.innerHTML=result.current.wind_kph+" km/h";
-        console.log(result.current.condition.text);
         if(result.current.is_day) {
             if(result.current.condition.text=="Sunny" || result.current.condition.text=="Clear"){
                 img.src="./images/day.svg";
