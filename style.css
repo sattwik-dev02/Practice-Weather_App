@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: #1F2937; */
+    background-color: #1c103e;
+}
+
+.content {
+    text-align: center;
+    position: relative;
+}
+
+h2 {
+    color: #16A34A;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.inp {
+    padding: 5px 10px;
+    outline: none;
+    border: 2px solid black;
+    width: 182px;
+    border-radius: 4px;
+}
+
+.search {
+    padding: 7px;
+    border: 2px solid #16A34A;
+    border-radius: 4px;
+    margin-left: 5px;
+    color: white;
+    background-color: #16A34A;
+    cursor: pointer;
+}
+
+.search:hover {
+    background-color: #16823e;
+}
+
+.display-card {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    width: 380px;
+    height: 185px;
+    border: 2px solid #16A34A;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    visibility: hidden;
+}
+
+.info {
+    height: 165px;
+    width: 195px;
+    font-weight: bold;
+    background-color: white;
+    color: rgb(1, 1, 184);
+    border-radius: 5px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.info span {
+    color: black;
+}
+
+.image {
+    height: 165px;
+    width: 165px;
+    color: #16A34A;
+}
+
+.error {
+    margin-top: 10px;
+    position: absolute;
+    top: 106px;
+    left: 70px;
+    text-align: center; 
+    color: brown;
+    font-size: 18px;
+    visibility: hidden;
+}
